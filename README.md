@@ -1,4 +1,4 @@
-<h1 align="center">Abhin B</h1>
+<h1 align="center">Abhin Binu</h1>
 <h3 align="center">Quantitative Research Engineer | Mathematics & Computing – IIT Goa</h3>
 
 ---
