@@ -5,7 +5,7 @@
 
 ## Profile
 
-MSc Quantitative Finance, UCD Michael Smurfit Graduate Business School · BTech Mathematics & Computing, IIT Goa
+MSc Quantitative Finance, UCD Michael Smurfit Graduate Business School · BTech Mathematics & Computing, IIT Goa.
 Building reproducible, execution-aware quantitative research systems across derivatives pricing, systematic equities, and intraday futures backtesting.
 
 I am particularly interested in:
