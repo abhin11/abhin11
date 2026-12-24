@@ -5,8 +5,8 @@
 
 ## Profile
 
-I hold a degree in Mathematics & Computing from IIT Goa with strong foundations in probability theory, numerical methods, optimization, and statistical modelling.
-My work focuses on building quantitative research systems that combine mathematical rigour with production-grade engineering.
+MSc Quantitative Finance, UCD Michael Smurfit Graduate Business School · BTech Mathematics & Computing, IIT Goa
+Building reproducible, execution-aware quantitative research systems across derivatives pricing, systematic equities, and intraday futures backtesting.
 
 I am particularly interested in:
 
